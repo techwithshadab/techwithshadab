@@ -2,12 +2,12 @@
 
 I am Shadab, a Lead Engineer - Data & GenAI at MathCo. I am a Google Developer Expert (AI/ML), an AWS Community Builder, and a TEDx speaker. I co-founded Quantum Computing India and currently serve as a Global Ambassador for the Responsible AI Governance Network.
 
-• 🔭 I’m currently working on: Enterprise-grade Agentic AI systems, multi-agent workflows, and research in Quantum-Classical Hybrid Networks for healthcare </br>
-• 🌱 I’m currently mastering: Systemic AI, Quantum Machine Learning (QML), Post-Quantum Cryptography (PQC) </br>
-• 👯 I’m looking to collaborate on: Quantum Machine Learning (QML) research, Responsible AI Governance frameworks, and Agentic AI projects </br>
-• 💬 Ask me about: Generative AI, Agentic AI, Quantum Machine Learning, Qiskit, MLOps, and Technology Policy </br>
-• 📫 How to reach me: shadab.cs0058@gmail.com or via my portfolio at shadabhussain.com </br>
-• 😄 Pronouns: He/Him
+🔭 I’m currently working on Enterprise-grade Agentic AI systems, multi-agent workflows, & research in QML for healthcare </br>
+🌱 I’m currently mastering Systemic AI, Quantum Machine Learning (QML), Post-Quantum Cryptography (PQC) </br>
+👯 I’m looking to collaborate on QML research, Responsible AI Governance frameworks, and Agentic AI projects </br>
+💬 Ask me about Generative AI, Agentic AI, QML, Qiskit, MLOps, & Technology Policy </br>
+📫 How to reach me: shadab.cs0058@gmail.com or via my portfolio at shadabhussain.com </br>
+😄 Pronouns: He/Him
 
 
 <p align = "center">
