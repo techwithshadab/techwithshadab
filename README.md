@@ -6,7 +6,7 @@ I am Shadab, a Lead Engineer - Data & GenAI at MathCo. I am a Google Developer E
 🌱 I’m currently mastering Systemic AI, Quantum Machine Learning (QML), Post-Quantum Cryptography (PQC) </br>
 👯 I’m looking to collaborate on QML research, Responsible AI Governance frameworks, and Agentic AI projects </br>
 💬 Ask me about Generative AI, Agentic AI, QML, Qiskit, MLOps, & Technology Policy </br>
-📫 How to reach me: shadab.cs0058@gmail.com or via my portfolio at shadabhussain.com </br>
+📫 How to reach me: shadab.cs0058@gmail.com or via my portfolio at [shadabhussain.com](https://shadabhussain.com/) </br>
 😄 Pronouns: He/Him
 
 
