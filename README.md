@@ -11,8 +11,8 @@ I am Shadab, a Lead Engineer - Data & GenAI at MathCo. I am a Google Developer E
 
 
 <p align = "center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=techwithshadab&show_icons=true&include_all_commits=true&count_private=true&theme=radical" alt="Shadab's Github Stats" />
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techwithshadab&hide=javascript,c-sharp,html&theme=radical&count_private=true" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=techwithshadab&show_icons=true&include_all_commits=true&theme=radical" alt="Shadab's Github Stats" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techwithshadab&hide=javascript,c%23,html&theme=radical" />
 </p>
 </br>
 </br>
